@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "src"))
 from pauli_channel_distance import (
     apply_chi, channel_diagnostics, pauli_basis, pauli_twirl_chi,
     qutip_chi_to_canonical,
@@ -88,7 +88,7 @@ manifest = {
     "pattern_fraction": "Squared Frobenius projection weight in chi off-diagonal space, NOT a fraction of diamond distance or gate infidelity.",
     "source_sha256": {
         str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
-        for p in (paired_path, matrix_path, Path(__file__), ROOT / "pauli_channel_distance.py")
+        for p in (paired_path, matrix_path, Path(__file__), ROOT / "src/pauli_channel_distance.py")
     },
 }
 (DEST / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")

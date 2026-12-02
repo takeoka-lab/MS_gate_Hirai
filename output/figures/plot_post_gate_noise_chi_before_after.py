@@ -19,7 +19,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "src"))
 import ms_gate_functions as mg
 
 OUTPUT_DIR = ROOT / "results" / "calibration_channel_comparison"

@@ -66,7 +66,7 @@ from datetime import datetime, timezone
 import importlib.metadata as metadata
 
 PROJECT_ROOT = next((p for p in [Path.cwd(), *Path.cwd().parents]
-                     if (p / 'pauli_channel_distance.py').is_file()), None)
+                     if (p / 'src/pauli_channel_distance.py').is_file()), None)
 if PROJECT_ROOT is None:
     raise RuntimeError('プロジェクトルート、またはその配下から実行してください。')
 if str(PROJECT_ROOT) not in sys.path:
@@ -748,8 +748,8 @@ manifest = {
     'source_hashes': {str(p.relative_to(PROJECT_ROOT)): sha256(p)
                       for p in [PROJECTED_PATH, RAW_PATH, SUMMARY_PATH,
                                 SOURCE_DIR/'preparation_manifest.json',
-                                PROJECT_ROOT/'prepare_pauli_distance_inputs.py',
-                                PROJECT_ROOT/'pauli_channel_distance.py',
+                                PROJECT_ROOT/'src/prepare_pauli_distance_inputs.py',
+                                PROJECT_ROOT/'src/pauli_channel_distance.py',
                                 PROJECT_ROOT/'requirements-pauli-distance.txt']},
     'all_sdp_accepted': bool(metrics.sdp_accepted.all()) if RUN_SDP else None,
     'max_sdp_gap': float(metrics.diamond_sdp_gap.max()) if RUN_SDP else None,
@@ -784,7 +784,7 @@ notebook.metadata = {
     'kernelspec': {'display_name': 'Python (MS Pauli distance)', 'language': 'python', 'name': 'ms-pauli-distance'},
     'language_info': {'name': 'python', 'version': '3.9.6'},
 }
-destination = ROOT / 'pauli_twirl_channel_distance.ipynb'
+destination = ROOT / 'notebooks/pauli_twirl_channel_distance.ipynb'
 nbf.validate(notebook)
 nbf.write(notebook, destination)
 print(destination, len(cells), 'cells')

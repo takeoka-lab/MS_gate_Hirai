@@ -57,7 +57,7 @@ from dataclasses import asdict
 from importlib.metadata import version, PackageNotFoundError
 
 PROJECT_ROOT = next((p for p in [Path.cwd(), *Path.cwd().parents]
-                     if (p/'kirchhoff_channel_benchmark.py').is_file()), None)
+                     if (p/'src/kirchhoff_channel_benchmark.py').is_file()), None)
 if PROJECT_ROOT is None:
     raise RuntimeError('プロジェクトのフォルダ内から実行してください。')
 sys.path.insert(0, str(PROJECT_ROOT)) if str(PROJECT_ROOT) not in sys.path else None
@@ -513,6 +513,6 @@ notebook = nbf.v4.new_notebook(cells=cells)
 notebook.metadata.update(kernelspec={'display_name': 'Python (MS Pauli distance)',
                                     'language': 'python', 'name': 'ms-pauli-distance'},
                          language_info={'name': 'python', 'version': '3.9.6'})
-path = ROOT/'kirchhoff_fidelity_channel_comparison.ipynb'
+path = ROOT/'notebooks/kirchhoff_fidelity_channel_comparison.ipynb'
 nbf.write(notebook, path)
 print(path)

@@ -8,7 +8,7 @@ root = Path(__file__).resolve().parents[2]
 output = root/'results/kirchhoff_fidelity_channel_comparison'
 os.environ.setdefault('IPYTHONDIR', str(output/'.ipython'))
 os.environ.setdefault('MPLCONFIGDIR', str(output/'.matplotlib'))
-path = root/'kirchhoff_fidelity_channel_comparison.ipynb'
+path = root/'notebooks/kirchhoff_fidelity_channel_comparison.ipynb'
 notebook = nbformat.read(path, as_version=4)
 
 
