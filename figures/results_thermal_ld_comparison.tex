@@ -1,0 +1,272 @@
+We examined how the initial mean phonon number $\bar n$ and the
+individual noise sources affect the MS gate implemented with a
+rectangular pulse. With motional heating, motional dephasing, spin
+dephasing, and photon scattering all set to their nominal rates,
+the average gate infidelity $1-F_{\mathrm{avg}}$ increased from
+$0.195\%$ at $\bar n=0.01$ to $1.23\%$ at $\bar n=4$
+[Fig.~\ref{fig:nominal_generator_vs_nbar}(a)]. With all four noise
+sources switched off, the corresponding infidelities were
+$0.0249\%$ and $0.822\%$, respectively.
+The increase in infidelity with initial motional occupation was
+therefore also present in the all-off reference.
+
+For comparison, the first-order Lamb--Dicke model gave all-on
+infidelities of \(0.173\%\) at \(\bar n=0.01\) and
+\(0.456\%\) at \(\bar n=4\) under the same drive and noise
+settings. At \(\bar n=4\), the corrected-model infidelity was
+approximately \(2.70\) times the first-order prediction.
+With all four sources switched off, the first-order result was
+near zero on the scale of the figure. Its small numerical residuals
+were identified as truncation effects and are not interpreted as
+physical thermal errors.
+
+
+To resolve the error structure underlying this dependence,
+we decomposed the error generator $\mathcal K$ in the
+complete H/S/C/A basis.
+With all four noise sources at their nominal rates, we first
+ranked the coefficients by absolute magnitude at
+$\bar n=2,3,4$.
+In the LD-corrected model, the same five coefficients ranked
+highest at these occupations:
+$h_{XX}$, $s_{XX}$, $s_{IX}$, $s_{XI}$, and $c_{IX,XI}$.
+Figure~\ref{fig:nominal_generator_vs_nbar}(b) follows these
+selected components over $0.01\leq\bar n\leq4$.
+Among them, the coherent coefficient $h_{XX}$ was the largest
+at every occupation shown and increased with $\bar n$.
+This motivates the drive-amplitude correction examined below
+and the assessment of its effect on the accuracy of the
+Pauli approximation.
+The two local $X$ coefficients and their cross coefficient tracked
+one another closely [Fig.~\ref{fig:nominal_generator_vs_nbar}(b)].
+At $\bar n=4$, for example,
+
+
+\begin{equation}
+    (s_{IX},\,s_{XI},\,c_{IX,XI})
+    = (2.476,\,2.476,\,2.451)\times 10^{-3}
+    \quad \text{per gate}.
+\end{equation}
+
+This pattern is consistent with a collective dissipative component:
+a dissipator with jump operator $IX+XI$ contributes equally to
+$\mathcal S_{IX}$, $\mathcal S_{XI}$, and $\mathcal C_{IX,XI}$.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.88\linewidth]
+    {Results/nominal_generator_vs_nbar.pdf}
+    \caption{
+        Gate errors versus initial mean phonon number for a
+        rectangular MS pulse before amplitude calibration.
+        (a) Average gate infidelity in percent for the corrected
+        first-sideband model and the first-order Lamb--Dicke model,
+        each with all four noise sources at nominal rates or all off.
+        The first-order all-off numerical residuals are
+        indistinguishable from zero on this scale.
+        (b) The coefficients \(h_{XX}\), \(s_{XX}\), \(s_{IX}\),
+        \(s_{XI}\), and \(c_{IX,XI}\) in the corrected model with
+        all sources at nominal rates, from the complete H/S/C/A
+        decomposition. All displayed values are positive and the
+        vertical axis is logarithmic.
+        These five components rank highest in absolute magnitude
+        at each of \(\bar n=2,3,4\).
+        The \(s_{IX}\), \(s_{XI}\), and \(c_{IX,XI}\) curves nearly
+        overlap. Markers denote calculated occupations
+        \(\bar n=0.01,1,2,3,4\), and lines are guides to the eye.
+    }
+    \label{fig:nominal_generator_vs_nbar}
+\end{figure}
+
+\paragraph{Effect of the higher-order Lamb--Dicke correction.}
+
+To determine how the retained Lamb--Dicke correction changes the
+error structure, we compared the generator coefficients of the
+first-order model (LD1) and the corrected first-sideband model (LD3)
+at the same drive settings and nominal noise rates
+[Fig.~\ref{fig:ld1_ld3_generator_comparison}].
+Here, LD3 denotes the cubic Lamb--Dicke correction to the retained
+first-sideband interaction, for which the effective lowering
+operator is
+\begin{equation}
+    a_{\mathrm{eff}}
+    = a-\frac{\eta^2}{2}(N+1)a,
+    \qquad N=a^\dagger a,
+    \label{eq:ld3_effective_lowering}
+\end{equation}
+whereas LD1 uses \(a_{\mathrm{eff}}=a\).
+The term LD3 does not imply that all sideband terms through cubic
+order are included.
+Both channels were processed using the same CPTP projection and
+H/S/C/A decomposition, without amplitude recalibration.
+
+The principal changes occurred in the coherent and stochastic
+\(XX\) components.
+At \(\bar n=4\), \(h_{XX}\) increased from approximately
+\(2.30\times10^{-5}\) rad per gate in LD1 to
+\(7.27\times10^{-2}\) rad per gate in LD3.
+The stochastic coefficient \(s_{XX}\) increased from
+\(1.84\times10^{-4}\) to \(4.29\times10^{-3}\) per gate,
+corresponding to an approximately \(23.4\)-fold increase.
+In LD1, both coefficients varied comparatively little over the
+sampled occupations, whereas LD3 exhibited a pronounced increase
+with \(\bar n\).
+The higher-order correction therefore changes the balance of error
+components, rather than simply increasing all coefficients uniformly.
+
+The collective-\(X\) components, in contrast, were already present
+in the first-order model with dissipation.
+At \(\bar n=4\), \(c_{IX,XI}\) changed from
+\(2.255\times10^{-3}\) in LD1 to \(2.451\times10^{-3}\)
+per gate in LD3, an increase of approximately \(8.7\%\).
+The local coefficients \(s_{IX}\) and \(s_{XI}\) showed similarly
+modest changes, while \(s_{IZ}\) remained nearly unchanged.
+Thus, the collective cross component cannot be attributed solely
+to the higher-order Lamb--Dicke correction.
+These comparisons include all four noise sources; their differences
+reflect both the change in the coherent gate dynamics and its
+interplay with dissipation.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]
+    {Results/ld1_ld3_generator_comparison.pdf}
+    \caption{
+        Error-generator comparison between the first-order
+        Lamb--Dicke model (LD1) and the corrected first-sideband
+        model (LD3), before drive-amplitude calibration.
+        Both models use the same rectangular pulse,
+        \(T=100\,\mu\mathrm{s}\), \(\eta=0.1\), and all four
+        noise sources at their nominal rates.
+        Panels show (a) \(h_{XX}\), (b) \(s_{XX}\),
+        (c) \(c_{IX,XI}\), (d) \(s_{IX}\), (e) \(s_{XI}\),
+        and (f) \(s_{IZ}\), each multiplied by \(10^3\).
+        Values are signed coefficients per gate; panels use
+        independent linear vertical scales.
+        Both models undergo the same CPTP projection and complete
+        H/S/C/A decomposition.
+        Markers denote \(\bar n=0.01,1,2,3,4\), and connecting
+        lines are guides to the eye.
+        LD3 retains the cubic correction to the first sideband,
+        not all sidebands through cubic order.
+    }
+    \label{fig:ld1_ld3_generator_comparison}
+\end{figure}
+
+
+
+To determine how individual noise sources contribute to the
+temperature-dependent error structure, we varied one noise rate
+at a time while keeping the other three sources switched off.
+Figure~\ref{fig:isolated_noise_temperature_rate} combines the
+dependence on noise strength and initial mean phonon number.
+For each source, we sampled rates of
+$0,\,0.5,\,1,\,2,$ and $4$ times its nominal value at
+$\bar n=0.01,\,1,$ and $4$.
+We use $c_{IX,XI}$ to track the collective-$X$ cross
+component and $s_{IZ}$ to resolve a local $Z$ contribution
+from spin dephasing and photon scattering.
+These coefficients characterize selected features of the
+response rather than its complete generator structure.
+We evaluated the changes in average gate infidelity,
+the collective cross coefficient $c_{IX,XI}$, and the
+local $Z$ coefficient $s_{IZ}$ relative to the all-off
+reference at the same $\bar n$:
+
+\begin{equation}
+    \Delta q_i(\bar n,\Gamma_i)
+    = q_i(\bar n,\Gamma_i)-q_0(\bar n),
+    \qquad
+    q\in\{1-F_{\mathrm{avg}},\,c_{IX,XI},\,s_{IZ}\}.
+    \label{eq:single_source_response}
+\end{equation}
+
+Here, $q_i$ denotes the result with only source $i$ active,
+and $q_0$ denotes the all-off reference.
+The generator-coefficient changes are obtained by decomposing
+$\mathcal K_i-\mathcal K_0$ in the same H/S/C/A basis.
+
+Motional dephasing showed the strongest dependence on initial
+occupation in both the infidelity increment and the collective
+cross coefficient.
+At its nominal rate, increasing $\bar n$ from $0.01$ to $4$
+increased $\Delta(1-F_{\mathrm{avg}})$ from
+$4.83\times10^{-4}$ to $2.89\times10^{-3}$, and
+$\Delta c_{IX,XI}$ from $2.22\times10^{-4}$ to
+$1.79\times10^{-3}$ per gate.
+Motional heating also increased the collective cross coefficient,
+but its response varied much less with initial occupation:
+at the nominal heating rate, $\Delta c_{IX,XI}$ changed from
+$2.44\times10^{-4}$ to $2.26\times10^{-4}$ per gate over
+the same range.
+The corresponding infidelity increment changed from
+$3.90\times10^{-4}$ to $3.58\times10^{-4}$.
+Thus, among the isolated sources considered here, motional
+dephasing was primarily responsible for the strong thermal
+growth of the additional collective-$X$ response.
+
+Spin dephasing and photon scattering produced a different
+generator response.
+Their changes in $c_{IX,XI}$ were negligible on the scale
+of the figure, whereas both generated a finite local
+$Z$ contribution.
+At $\bar n=0.01$ and nominal rates,
+$\Delta s_{IZ}=6.11\times10^{-5}$ per gate for spin
+dephasing and $1.13\times10^{-4}$ per gate for photon
+scattering.
+These increments decreased to $4.76\times10^{-5}$ and
+$9.10\times10^{-5}$ per gate, respectively, at $\bar n=4$,
+although their infidelity increments changed by only about
+$1\%$.
+The generator decomposition therefore resolves changes in
+error structure that are less apparent in the average gate
+infidelity alone.
+
+The dominant responses displayed in
+Fig.~\ref{fig:isolated_noise_temperature_rate} exhibited
+approximately linear trends over the sampled rate range.
+The separation between the curves at different $\bar n$
+was particularly pronounced for motional dephasing, showing
+that its collective-$X$ response becomes more sensitive to
+noise strength as the initial occupation increases.
+These single-source comparisons identify the response to each
+noise source separately.
+To assess how well the corresponding infidelity increments
+combine when multiple sources are active, we also evaluated
+all six pairs of noise sources.
+The pairwise analysis, including rate sweeps and deviations
+from the additive prediction, is presented in
+Appendix~\ref{app:pairwise_rate_sweep}.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.98\linewidth]
+    {Results/isolated_noise_temperature_rate.pdf}
+    \caption{
+        Dependence of single-source error increments on noise
+        strength and initial mean phonon number before
+        drive-amplitude calibration.
+        Columns correspond to motional heating, motional
+        dephasing, spin dephasing, and photon scattering.
+        From top to bottom, the rows show
+        $\Delta(1-F_{\mathrm{avg}})$,
+        $\Delta c_{IX,XI}$, and $\Delta s_{IZ}$,
+        each multiplied by $10^3$.
+        Every increment is measured relative to the all-off
+        reference at the same initial occupation.
+        The other three noise sources are switched off.
+        The horizontal axis is the selected noise rate
+        normalized by its nominal value $\Gamma_0$,
+        given above each column.
+        Colors and marker shapes distinguish
+        $\bar n=0.01,\,1,$ and $4$.
+        Markers denote simulated rate multipliers
+        $0,\,0.5,\,1,\,2,$ and $4$; connecting lines
+        are guides to the eye.
+        The spin-dephasing rate is $1/T_2^*$, and the
+        photon-scattering rate is the sum of the Rayleigh
+        and Raman rates, which are scaled together.
+        Generator coefficients are expressed per gate.
+    }
+    \label{fig:isolated_noise_temperature_rate}
+\end{figure}

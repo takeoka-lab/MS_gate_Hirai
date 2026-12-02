@@ -1,0 +1,74 @@
+\paragraph{Effect of the higher-order Lamb--Dicke correction.}
+
+To determine how the retained Lamb--Dicke correction changes the
+error structure, we compared the generator coefficients of the
+first-order model (LD1) and the corrected first-sideband model (LD3)
+at the same drive settings and nominal noise rates
+[Fig.~\ref{fig:ld1_ld3_generator_comparison}].
+Here, LD3 denotes the cubic Lamb--Dicke correction to the retained
+first-sideband interaction, for which the effective lowering
+operator is
+\begin{equation}
+    a_{\mathrm{eff}}
+    = a-\frac{\eta^2}{2}(N+1)a,
+    \qquad N=a^\dagger a,
+    \label{eq:ld3_effective_lowering}
+\end{equation}
+whereas LD1 uses \(a_{\mathrm{eff}}=a\).
+The term LD3 does not imply that all sideband terms through cubic
+order are included.
+Both channels were processed using the same CPTP projection and
+H/S/C/A decomposition, without amplitude recalibration.
+
+The principal changes occurred in the coherent and stochastic
+\(XX\) components.
+At \(\bar n=4\), \(h_{XX}\) increased from approximately
+\(2.30\times10^{-5}\) rad per gate in LD1 to
+\(7.27\times10^{-2}\) rad per gate in LD3.
+The stochastic coefficient \(s_{XX}\) increased from
+\(1.84\times10^{-4}\) to \(4.29\times10^{-3}\) per gate,
+corresponding to an approximately \(23.4\)-fold increase.
+In LD1, both coefficients varied comparatively little over the
+sampled occupations, whereas LD3 exhibited a pronounced increase
+with \(\bar n\).
+The higher-order correction therefore changes the balance of error
+components, rather than simply increasing all coefficients uniformly.
+
+The collective-\(X\) components, in contrast, were already present
+in the first-order model with dissipation.
+At \(\bar n=4\), \(c_{IX,XI}\) changed from
+\(2.255\times10^{-3}\) in LD1 to \(2.451\times10^{-3}\)
+per gate in LD3, an increase of approximately \(8.7\%\).
+The local coefficients \(s_{IX}\) and \(s_{XI}\) showed similarly
+modest changes, while \(s_{IZ}\) remained nearly unchanged.
+Thus, the collective cross component cannot be attributed solely
+to the higher-order Lamb--Dicke correction.
+These comparisons include all four noise sources; their differences
+reflect both the change in the coherent gate dynamics and its
+interplay with dissipation.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]
+    {Results/ld1_ld3_generator_comparison.pdf}
+    \caption{
+        Error-generator comparison between the first-order
+        Lamb--Dicke model (LD1) and the corrected first-sideband
+        model (LD3), before drive-amplitude calibration.
+        Both models use the same rectangular pulse,
+        \(T=100\,\mu\mathrm{s}\), \(\eta=0.1\), and all four
+        noise sources at their nominal rates.
+        Panels show (a) \(h_{XX}\), (b) \(s_{XX}\),
+        (c) \(c_{IX,XI}\), (d) \(s_{IX}\), (e) \(s_{XI}\),
+        and (f) \(s_{IZ}\), each multiplied by \(10^3\).
+        Values are signed coefficients per gate; panels use
+        independent linear vertical scales.
+        Both models undergo the same CPTP projection and complete
+        H/S/C/A decomposition.
+        Markers denote \(\bar n=0.01,1,2,3,4\), and connecting
+        lines are guides to the eye.
+        LD3 retains the cubic correction to the first sideband,
+        not all sidebands through cubic order.
+    }
+    \label{fig:ld1_ld3_generator_comparison}
+\end{figure}

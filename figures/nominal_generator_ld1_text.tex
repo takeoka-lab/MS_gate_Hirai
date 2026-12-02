@@ -1,0 +1,52 @@
+% Insert after the opening paragraph discussing all-on/all-off infidelity.
+To isolate the effect of the retained higher-order Lamb--Dicke
+correction, we compared these results with the first-order
+Lamb--Dicke model at the same drive parameters and noise rates
+[Fig.~\ref{fig:nominal_generator_vs_nbar}(a)].
+With all four noise sources at their nominal rates, the
+first-order model gave infidelities of \(0.173\%\) at
+\(\bar n=0.01\) and \(0.456\%\) at \(\bar n=4\),
+compared with \(0.195\%\) and \(1.228\%\), respectively,
+when the higher-order correction was retained.
+At \(\bar n=4\), retaining this correction therefore
+increased the infidelity by approximately a factor of \(2.70\).
+With all four sources switched off, the first-order model
+approaches an ideal closed-loop gate, whereas the corrected
+model retains a substantial occupation-dependent error.
+The small all-off residuals in the first-order calculation
+were identified as primarily Fock-space truncation effects.
+This comparison establishes a contribution from the retained
+higher-order correction to the thermal growth of gate error;
+the all-on difference also includes its interplay with the
+explicit dissipative processes.
+
+% Updated figure caption and path (change figures/ to Results/ if needed).
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.88\linewidth]
+    {figures/nominal_generator_vs_nbar.pdf}
+    \caption{
+        Dependence of gate errors on initial mean phonon number
+        \(\bar n\) for a rectangular MS pulse before calibration.
+        (a) Average gate infidelity in percent for the model retaining
+        the higher-order Lamb--Dicke correction and the first-order
+        Lamb--Dicke model, each with all four noise sources at their
+        nominal rates or switched off.
+        Drive parameters and noise rates are held fixed between models.
+        The corrected-model points are at \(\bar n=0.01,1,4,10,20\);
+        first-order results are shown only at \(\bar n=0.01,1,2,3,4\).
+        The inset enlarges the common occupation range.
+        First-order all-off numerical residuals are indistinguishable
+        from zero on this scale and are primarily due to Fock-space
+        truncation, rather than physical thermal errors.
+        (b) The coefficients \(h_{XX}\), \(s_{XX}\), \(s_{IX}\),
+        \(s_{XI}\), and \(c_{IX,XI}\) per gate for the corrected
+        model with all four sources at their nominal rates.
+        These components rank highest in absolute magnitude at
+        \(\bar n=2,3,4\); all displayed values are positive and
+        are plotted on a logarithmic axis.
+        The \(s_{IX}\), \(s_{XI}\), and \(c_{IX,XI}\) curves
+        nearly overlap. Connecting lines are guides to the eye.
+    }
+    \label{fig:nominal_generator_vs_nbar}
+\end{figure}

@@ -1,0 +1,8 @@
+{
+  "source": "results/ld_second_order_rwa_vs_corrected_sideband/e046c7f302df0832",
+  "sha256": "1bcc79a5fb672fce53699ef8bb7687f8ceb9b4d9083cc14e57e84d3dfe132613",
+  "LD1": "a_eff=a; first-sideband model after motional RWA",
+  "LD3": "a_eff=a - eta^2/2*(N+1)*a; cubic correction to first sideband only",
+  "processing": "Saved residual PTM -> superoperator -> common CPTP projection -> real logm -> complete H/S/C/A",
+  "scope": "No new dynamics or convergence sweep; all-on plot; raw/projected diagnostics saved."
+}
