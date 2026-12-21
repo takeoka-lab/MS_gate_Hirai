@@ -1,0 +1,4 @@
+left_condition,right_condition,gap_change,approx_wald_ci95_low,approx_wald_ci95_high
+calibrated_rectangular,nominal_rectangular,-0.003672999999999999,-0.008736230803278523,0.0013902308032785245
+calibrated_hughes,nominal_rectangular,-0.0028610000000000007,-0.007478762278395368,0.001756762278395367
+calibrated_hughes,calibrated_rectangular,0.0008119999999999985,-0.0027921772270704226,0.00441617722707042

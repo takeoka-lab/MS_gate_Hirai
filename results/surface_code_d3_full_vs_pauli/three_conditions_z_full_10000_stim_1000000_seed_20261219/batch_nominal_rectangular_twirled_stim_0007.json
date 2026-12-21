@@ -1,0 +1,16 @@
+{
+  "task_id": "nominal_rectangular_twirled_stim_0007",
+  "condition": "nominal_rectangular",
+  "stage": "new_condition",
+  "basis": "z",
+  "model": "twirled_stim",
+  "backend": "Stim",
+  "batch": 7,
+  "seed": 1455682906,
+  "shots": 100000,
+  "failures": 4324,
+  "sampling_s": 0.017738041999109555,
+  "postprocess_s": 0.0417185000005702,
+  "compile_s": 2.8541999199660495e-05,
+  "completed_at": "2026-12-19T00:30:48.176500+09:00"
+}

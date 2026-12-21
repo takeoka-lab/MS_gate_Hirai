@@ -1,0 +1,110 @@
+{
+  "definition": "p_P = Re(chi_PP), Tr chi = 1; p_error = sum(P != II) p_P; r = (4/5) p_error",
+  "model": "Single-mode first-sideband model including the finite-eta coupling correction; uncalibrated rectangular pulse",
+  "parameters": {
+    "gate_time_s": 0.0001,
+    "eta": 0.1,
+    "A": 0.125,
+    "delta": 0.5,
+    "heating_rate_per_s": 10,
+    "motional_dephasing_rate_per_s": 18,
+    "T2_star_s": 0.3,
+    "rayleigh_rate_per_s": 3,
+    "raman_rate_per_s": 1
+  },
+  "probability_columns": [
+    "II",
+    "IX",
+    "IY",
+    "IZ",
+    "XI",
+    "XX",
+    "XY",
+    "XZ",
+    "YI",
+    "YX",
+    "YY",
+    "YZ",
+    "ZI",
+    "ZX",
+    "ZY",
+    "ZZ"
+  ],
+  "data": [
+    {
+      "nbar": 0.01,
+      "source": "results/chi_error_element_fit/advanced_publication_validation/cptp_projection/cptp_chi_nbar_0p01.npz",
+      "projection_status": {
+        "iterations": 1,
+        "min_choi_eigenvalue": 1.471214406831124e-07,
+        "tp_frobenius_error": 1.1102465431573902e-16,
+        "relative_final_step": 5.683537319725864e-16
+      }
+    },
+    {
+      "nbar": 2.0,
+      "source": "results/chi_error_element_fit/advanced_publication_validation/cptp_projection/cptp_chi_nbar_2p0.npz",
+      "projection_status": {
+        "iterations": 1,
+        "min_choi_eigenvalue": 1.5412728681129048e-07,
+        "tp_frobenius_error": 8.68056909101299e-19,
+        "relative_final_step": 5.828582276826416e-16
+      }
+    },
+    {
+      "nbar": 3.0,
+      "source": "results/chi_error_element_fit/advanced_publication_validation/cptp_projection/cptp_chi_nbar_3p0.npz",
+      "projection_status": {
+        "iterations": 5,
+        "min_choi_eigenvalue": -2.4785536660574024e-12,
+        "tp_frobenius_error": 1.5744394050957395e-16,
+        "relative_final_step": 5.596028018210405e-12
+      }
+    },
+    {
+      "nbar": 4.0,
+      "source": "results/chi_error_element_fit/advanced_publication_validation/cptp_projection/cptp_chi_nbar_4p0.npz",
+      "projection_status": {
+        "iterations": 1,
+        "min_choi_eigenvalue": 1.5512932101125928e-07,
+        "tp_frobenius_error": 1.626281570152284e-16,
+        "relative_final_step": 7.34491167829822e-16
+      }
+    },
+    {
+      "nbar": 5.0,
+      "source": "results/chi_error_element_fit/advanced_publication_validation/cptp_projection/cptp_chi_nbar_5p0.npz",
+      "projection_status": {
+        "iterations": 6,
+        "min_choi_eigenvalue": -6.101366059542695e-13,
+        "tp_frobenius_error": 1.9662122626549165e-16,
+        "relative_final_step": 1.340654435162713e-12
+      }
+    },
+    {
+      "nbar": 10.0,
+      "source": "results/chi_error_element_fit/advanced_publication_validation/cptp_projection/cptp_chi_nbar_10p0.npz",
+      "projection_status": {
+        "iterations": 5,
+        "min_choi_eigenvalue": -3.4156654978645835e-12,
+        "tp_frobenius_error": 1.5961012728032718e-16,
+        "relative_final_step": 7.774533058246697e-12
+      }
+    },
+    {
+      "nbar": 20.0,
+      "source": "results/chi_error_element_fit/advanced_publication_validation/cptp_projection/cptp_chi_nbar_20p0.npz",
+      "projection_status": {
+        "iterations": 6,
+        "min_choi_eigenvalue": -1.2492008115288003e-12,
+        "tp_frobenius_error": 1.2401704455911755e-16,
+        "relative_final_step": 2.8510969044816226e-12
+      }
+    }
+  ],
+  "notes": [
+    "II is the probability of no Pauli error and is omitted from component plots.",
+    "Saved CPTP-projected channels are used, consistently with the previous presentation graph.",
+    "Very small 1e-8 to 1e-7 components are sensitive to numerical corrections; avoid assigning physical significance to their small variation."
+  ]
+}

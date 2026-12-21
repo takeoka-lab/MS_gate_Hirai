@@ -1,0 +1,162 @@
+{
+  "created_at": "2026-12-11T10:20:46.783283+09:00",
+  "python": "3.9.6 (default, Oct 19 2026, 19:18:13) \n[Clang 21.0.0 (clang-2100.4.1.1)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.0",
+    "pandas": "2.2.2",
+    "matplotlib": "3.8.4",
+    "qutip": "5.0.4",
+    "stim": "1.15.0",
+    "pymatching": "2.3.0",
+    "qiskit": "2.0.2",
+    "qiskit-aer": "0.17.0"
+  },
+  "channel": {
+    "input": "results/matched_pulse_calibration_sweep/100us/standard_4.npz",
+    "sha256": "425c4043c38bbd15b6abeed0dd18f97f686a1a414dfc346ab76c26747338ca0d",
+    "condition": "calibrated_rectangular",
+    "n_bar": 4.0,
+    "gate_time_s": 0.0001,
+    "amplitude_scale": 1.049773033019913,
+    "projection_chi_frobenius_change": 5.004704024440476e-16,
+    "projection_status": {
+      "iterations": 1,
+      "min_choi_eigenvalue": 2.1606128184582625e-07,
+      "tp_frobenius_error": 6.681675922001684e-20,
+      "relative_final_step": 3.8515292331987997e-16
+    },
+    "kraus_cleanup_chi_frobenius_change": 3.863787536597264e-16,
+    "full_kraus_rank": 16,
+    "chi_offdiagonal_frobenius_norm": 0.00555315523029795,
+    "single_gate_average_infidelity": 0.00936594825239565,
+    "chi_trace_error": 1.1102236893975218e-16,
+    "choi_hermiticity_error": 3.1407267842848446e-16,
+    "choi_min_eigenvalue": 2.1606128183706385e-07,
+    "choi_tp_frobenius_error": 1.2135804764157176e-15,
+    "cptp_within_tolerance": true
+  },
+  "settings": {
+    "distance": 3,
+    "rounds": 3,
+    "bases": [
+      "z",
+      "x"
+    ],
+    "seed": 20261210,
+    "pilot_shots": 64,
+    "main_shots": 2048,
+    "batch_shots": 64,
+    "stim_reference_shots": 10000,
+    "warmup_shots": 2,
+    "run_pilot": true,
+    "run_main": true,
+    "aer_options": {
+      "method": "statevector",
+      "device": "CPU",
+      "precision": "double",
+      "max_parallel_threads": 1,
+      "max_parallel_shots": 1,
+      "max_parallel_experiments": 1,
+      "max_memory_mb": 1024,
+      "fusion_enable": false
+    }
+  },
+  "resources": [
+    {
+      "basis": "z",
+      "active_qubits": 17,
+      "rounds": 3,
+      "ms_gates": 72,
+      "measurements": 33,
+      "detectors": 24,
+      "statevector_MiB": 2.0,
+      "dense_density_matrix_GiB": 256.0
+    },
+    {
+      "basis": "x",
+      "active_qubits": 17,
+      "rounds": 3,
+      "ms_gates": 72,
+      "measurements": 33,
+      "detectors": 24,
+      "statevector_MiB": 2.0,
+      "dense_density_matrix_GiB": 256.0
+    }
+  ],
+  "validations": [
+    {
+      "basis": "z",
+      "ideal_shots": 16,
+      "ideal_check_s": 2.7515327499999955,
+      "warmup_s": 3.265376376000006,
+      "passed": true
+    },
+    {
+      "basis": "x",
+      "ideal_shots": 16,
+      "ideal_check_s": 2.9211397499999947,
+      "warmup_s": 3.2331014580000073,
+      "passed": true
+    }
+  ],
+  "timing": {
+    "channel_setup_s": 0.07209795799999696,
+    "circuit_decoder_transpile_setup_s": 2.5281680409999936,
+    "stim_sampler_compile_s": {
+      "z": 0.002504708998458227,
+      "x": 0.0011427500030549709
+    }
+  },
+  "qubit_mapping": {
+    "z": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "5": 3,
+      "8": 4,
+      "9": 5,
+      "10": 6,
+      "11": 7,
+      "12": 8,
+      "13": 9,
+      "14": 10,
+      "15": 11,
+      "16": 12,
+      "17": 13,
+      "18": 14,
+      "19": 15,
+      "25": 16
+    },
+    "x": {
+      "1": 0,
+      "2": 1,
+      "3": 2,
+      "5": 3,
+      "8": 4,
+      "9": 5,
+      "10": 6,
+      "11": 7,
+      "12": 8,
+      "13": 9,
+      "14": 10,
+      "15": 11,
+      "16": 12,
+      "17": 13,
+      "18": 14,
+      "19": 15,
+      "25": 16
+    }
+  },
+  "assumptions": [
+    "stationary memoryless reduced spin channel; same thermal state every gate",
+    "transport and transport heating omitted; in-gate noise in saved chi retained",
+    "ideal SPAM, single-qubit gates and resets; one noisy MS per CX",
+    "first native chi factor = control; second = target; B=(S H) tensor Rx(pi/2)",
+    "same Pauli-derived MWPM decoder; approximate_disjoint_errors=True",
+    "standard MWPM without correlation-aware decoding",
+    "LER is whole-experiment X/Z memory failure, not per-round or logical diamond error",
+    "independent shots/seeds; Wilson 95% intervals and Newcombe difference interval"
+  ]
+}

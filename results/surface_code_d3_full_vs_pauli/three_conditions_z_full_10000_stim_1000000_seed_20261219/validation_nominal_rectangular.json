@@ -1,0 +1,12 @@
+{
+  "condition": "nominal_rectangular",
+  "passed": true,
+  "ideal_shots": 16,
+  "warmup_shots": 2,
+  "ideal_check_s": 2.713470917002269,
+  "warmup_s": 2.603894208001293,
+  "seeds": {
+    "ideal_check": 3204170577,
+    "warmup": 1438573590
+  }
+}

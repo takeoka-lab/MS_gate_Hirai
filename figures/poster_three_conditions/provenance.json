@@ -1,0 +1,367 @@
+{
+  "width_cm": 20.51,
+  "height_cm": 14.7,
+  "png_dpi": 600,
+  "gate_time_us": 100.0,
+  "pulse_shaping": "Hughes-type smooth detuning",
+  "conditions": {
+    "standard_nominal": "Normal",
+    "standard": "Calibrated",
+    "smooth_detuning": "Pulse Shaping & Calibrated"
+  },
+  "condition_meanings": {
+    "Normal": "Rectangular pulse, nominal amplitude",
+    "Calibrated": "Rectangular pulse, amplitude calibrated separately at each nbar",
+    "Pulse Shaping & Calibrated": "Hughes-type pulse, amplitude calibrated separately at each nbar"
+  },
+  "noise": "All nominal noise sources; fixed scattering rates",
+  "error_channel": "E = G composed with inverse ideal gate (post-gate noise)",
+  "infidelity_definition": "100 * (1-F_avg) = 80*(1-chi_II_II), in percent",
+  "generator_definition": "K = log(R_error), full 240-element H/S/C/A decomposition; signed coefficients per gate",
+  "generator_display": "Five largest coefficients by maximum absolute value across the three nbar=4 channels",
+  "diamond_norm_definition": "||E - PauliTwirl(E)||_diamond = 2 * stored diamond distance",
+  "diamond_estimate_note": "Stored accepted SDP estimates; Choi bounds checked at all 15 points and SDP rerun at the three nbar=4 endpoints",
+  "source_summary_sha256": "9b9585a8c7e58dcffcca0ff9578853faf968aa4558b08a1b7f747665323ff3ca",
+  "source_diamond_sha256": "fd0c930208c24457f12fd7eb05bfeb5dfebeca1fb74db7b80e1c00b463e37133",
+  "validation": [
+    {
+      "source": "results/matched_pulse_calibration_sweep/100us/standard_nominal_0.01.npz",
+      "sha256": "0a03b895dbf58c73c6f74ba4cdaf4801b27feea8d896b5b1e4269bdb1e0b4079",
+      "projection": {
+        "iterations": 1,
+        "min_choi_eigenvalue": 1.5108453511745662e-07,
+        "tp_frobenius_error": 1.1102465472639945e-16,
+        "relative_final_step": 7.558044187959981e-16
+      },
+      "generator_fit_relative_residual": 8.856364324542632e-16,
+      "generator_exponential_relative_residual": 1.2196501470074903e-15,
+      "diamond_distance_bounds": {
+        "choi_trace_distance": 0.014417328816926941,
+        "diamond_lower_choi": 0.014417328816926941,
+        "diamond_upper_simple": 0.057669315267707764,
+        "diamond_upper_abs_choi": 0.014417329218219671
+      },
+      "fresh_endpoint_diamond_sdp": null
+    },
+    {
+      "source": "results/matched_pulse_calibration_sweep/100us/standard_nominal_1.npz",
+      "sha256": "ac149ebfceef0db9770e92af74a26808c9e5b88f1efa63ec9ef8a472fef1cf13",
+      "projection": {
+        "iterations": 1,
+        "min_choi_eigenvalue": 1.937752712245521e-07,
+        "tp_frobenius_error": 1.0877885521520504e-17,
+        "relative_final_step": 9.712155470712557e-16
+      },
+      "generator_fit_relative_residual": 6.183219983167002e-16,
+      "generator_exponential_relative_residual": 1.3012757491657621e-15,
+      "diamond_distance_bounds": {
+        "choi_trace_distance": 0.02991539337074598,
+        "diamond_lower_choi": 0.02991539337074598,
+        "diamond_upper_simple": 0.11966157348298392,
+        "diamond_upper_abs_choi": 0.02991539349900618
+      },
+      "fresh_endpoint_diamond_sdp": null
+    },
+    {
+      "source": "results/matched_pulse_calibration_sweep/100us/standard_nominal_2.npz",
+      "sha256": "b7d05b46325c012bc54b1b69d3443c6cf48ffeb302f7b5e04f441c6e2cf5af79",
+      "projection": {
+        "iterations": 1,
+        "min_choi_eigenvalue": 2.053538023594319e-07,
+        "tp_frobenius_error": 2.2236359122240444e-16,
+        "relative_final_step": 5.869035371654935e-16
+      },
+      "generator_fit_relative_residual": 5.077093152739517e-16,
+      "generator_exponential_relative_residual": 1.5311338596850855e-15,
+      "diamond_distance_bounds": {
+        "choi_trace_distance": 0.04513408513703501,
+        "diamond_lower_choi": 0.04513408513703501,
+        "diamond_upper_simple": 0.18053634054814005,
+        "diamond_upper_abs_choi": 0.04513408534338384
+      },
+      "fresh_endpoint_diamond_sdp": null
+    },
+    {
+      "source": "results/matched_pulse_calibration_sweep/100us/standard_nominal_3.npz",
+      "sha256": "e654a52f271ec4882513027c652b9231ee804fb337658aabd69efd6847c655ae",
+      "projection": {
+        "iterations": 1,
+        "min_choi_eigenvalue": 2.1113747572753346e-07,
+        "tp_frobenius_error": 9.852682124021289e-18,
+        "relative_final_step": 8.718962475476767e-16
+      },
+      "generator_fit_relative_residual": 4.574039444451713e-16,
+      "generator_exponential_relative_residual": 9.939672339041112e-16,
+      "diamond_distance_bounds": {
+        "choi_trace_distance": 0.05987159752412223,
+        "diamond_lower_choi": 0.05987159752412223,
+        "diamond_upper_simple": 0.23948639009648892,
+        "diamond_upper_abs_choi": 0.059871597900939766
+      },
+      "fresh_endpoint_diamond_sdp": null
+    },
+    {
+      "source": "results/matched_pulse_calibration_sweep/100us/standard_nominal_4.npz",
+      "sha256": "4e98a6dcbd7b42043ccd9880fb6778dfcc6f0e447411bbdd47b2a87c87e67227",
+      "projection": {
+        "iterations": 1,
+        "min_choi_eigenvalue": 2.1477314304620703e-07,
+        "tp_frobenius_error": 2.222463152319447e-16,
+        "relative_final_step": 8.227846121047123e-16
+      },
+      "generator_fit_relative_residual": 4.628776731705733e-16,
+      "generator_exponential_relative_residual": 1.3166597994580745e-15,
+      "diamond_distance_bounds": {
+        "choi_trace_distance": 0.07409473149975604,
+        "diamond_lower_choi": 0.07409473149975604,
+        "diamond_upper_simple": 0.29637892599902416,
+        "diamond_upper_abs_choi": 0.07409473236015145
+      },
+      "fresh_endpoint_diamond_sdp": {
+        "diamond_sdp_lower": 0.07409473149975604,
+        "diamond_sdp_upper": 0.07409473161978263,
+        "diamond_distance_estimate": 0.07409473155976934,
+        "diamond_sdp_gap": 1.2002658589249648e-10,
+        "diamond_sdp_relative_gap": 1.6199071549164025e-09,
+        "sdp_accepted": true,
+        "sdp_primal_objective_distance": 0.07409472912469013,
+        "sdp_dual_objective_distance": 0.07409473149974016,
+        "sdp_primal_min_constraint_eigenvalue_scaled": -1.1073742273252277e-08,
+        "sdp_primal_trace_error": 1.399805737989368e-08,
+        "sdp_dual_min_constraint_eigenvalue_scaled": -1.8692441258000556e-11,
+        "sdp_dual_witness_shift_scaled": 1.1869244131299208e-10,
+        "sdp_input_lower": 0.07409473149975601,
+        "sdp_repaired_dual_upper": 0.07409473161978263,
+        "sdp_primal_status": "optimal",
+        "sdp_dual_status": "optimal",
+        "sdp_solver": "SCS"
+      }
+    },
+    {
+      "source": "results/matched_pulse_calibration_sweep/100us/standard_0.01.npz",
+      "sha256": "be38b78fc2a5b373d8b2da8f8aff0c9d4b42f45386ed10881977703a8d7684fc",
+      "projection": {
+        "iterations": 1,
+        "min_choi_eigenvalue": 1.51962067753011e-07,
+        "tp_frobenius_error": 1.6089734780586618e-19,
+        "relative_final_step": 3.57354838129519e-16
+      },
+      "generator_fit_relative_residual": 6.4005954290119335e-15,
+      "generator_exponential_relative_residual": 9.16184134050941e-16,
+      "diamond_distance_bounds": {
+        "choi_trace_distance": 0.0012710758056603735,
+        "diamond_lower_choi": 0.0012710758056603735,
+        "diamond_upper_simple": 0.005084303222641494,
+        "diamond_upper_abs_choi": 0.0012710758975359678
+      },
+      "fresh_endpoint_diamond_sdp": null
+    },
+    {
+      "source": "results/matched_pulse_calibration_sweep/100us/standard_1.npz",
+      "sha256": "1da3d133192e129be5a03e5031b8ad6bea0de333d88af33013a6f34fa0e446b1",
+      "projection": {
+        "iterations": 1,
+        "min_choi_eigenvalue": 1.9476546052571818e-07,
+        "tp_frobenius_error": 1.110223039463643e-16,
+        "relative_final_step": 1.1507842017299629e-15
+      },
+      "generator_fit_relative_residual": 5.996176677008543e-15,
+      "generator_exponential_relative_residual": 9.132161310474418e-16,
+      "diamond_distance_bounds": {
+        "choi_trace_distance": 0.0024029265907560054,
+        "diamond_lower_choi": 0.0024029265907560054,
+        "diamond_upper_simple": 0.009611706363024022,
+        "diamond_upper_abs_choi": 0.0024029266114390054
+      },
+      "fresh_endpoint_diamond_sdp": null
+    },
+    {
+      "source": "results/matched_pulse_calibration_sweep/100us/standard_2.npz",
+      "sha256": "d34003e0de6fe5b4ca0cc4076652318298d1c75c6d0ac722e9b1446ca3e49edb",
+      "projection": {
+        "iterations": 1,
+        "min_choi_eigenvalue": 2.0642106575826452e-07,
+        "tp_frobenius_error": 2.4825363701677046e-16,
+        "relative_final_step": 4.756113590716162e-16
+      },
+      "generator_fit_relative_residual": 5.486669737615345e-15,
+      "generator_exponential_relative_residual": 1.0926316764613872e-15,
+      "diamond_distance_bounds": {
+        "choi_trace_distance": 0.003544578111580308,
+        "diamond_lower_choi": 0.003544578111580308,
+        "diamond_upper_simple": 0.014178312446321232,
+        "diamond_upper_abs_choi": 0.0035445781828898973
+      },
+      "fresh_endpoint_diamond_sdp": null
+    },
+    {
+      "source": "results/matched_pulse_calibration_sweep/100us/standard_3.npz",
+      "sha256": "abbef5ef925c39f4503ddca8e40417d14eccf5f85f8318eafd6135137ded6c6c",
+      "projection": {
+        "iterations": 1,
+        "min_choi_eigenvalue": 2.123142764359482e-07,
+        "tp_frobenius_error": 6.533081253203464e-19,
+        "relative_final_step": 1.0031885383910678e-15
+      },
+      "generator_fit_relative_residual": 2.1003462825140466e-15,
+      "generator_exponential_relative_residual": 1.0636765790122779e-15,
+      "diamond_distance_bounds": {
+        "choi_trace_distance": 0.0046780092461925805,
+        "diamond_lower_choi": 0.0046780092461925805,
+        "diamond_upper_simple": 0.018712036984770322,
+        "diamond_upper_abs_choi": 0.0046780093871468306
+      },
+      "fresh_endpoint_diamond_sdp": null
+    },
+    {
+      "source": "results/matched_pulse_calibration_sweep/100us/standard_4.npz",
+      "sha256": "425c4043c38bbd15b6abeed0dd18f97f686a1a414dfc346ab76c26747338ca0d",
+      "projection": {
+        "iterations": 1,
+        "min_choi_eigenvalue": 2.1606128184582625e-07,
+        "tp_frobenius_error": 6.681675922001684e-20,
+        "relative_final_step": 3.8515292331987997e-16
+      },
+      "generator_fit_relative_residual": 1.6071801421826361e-15,
+      "generator_exponential_relative_residual": 1.232518959877938e-15,
+      "diamond_distance_bounds": {
+        "choi_trace_distance": 0.005741572724110742,
+        "diamond_lower_choi": 0.005741572724110742,
+        "diamond_upper_simple": 0.02296629089644297,
+        "diamond_upper_abs_choi": 0.005741573280579476
+      },
+      "fresh_endpoint_diamond_sdp": {
+        "diamond_sdp_lower": 0.005741572724110758,
+        "diamond_sdp_upper": 0.005741572729205013,
+        "diamond_distance_estimate": 0.005741572726657885,
+        "diamond_sdp_gap": 5.094254879045579e-12,
+        "diamond_sdp_relative_gap": 8.87257746145617e-10,
+        "sdp_accepted": true,
+        "sdp_primal_objective_distance": 0.005741572724023338,
+        "sdp_dual_objective_distance": 0.005741572724587302,
+        "sdp_primal_min_constraint_eigenvalue_scaled": -4.720914760253079e-09,
+        "sdp_primal_trace_error": 8.226332948169102e-10,
+        "sdp_dual_min_constraint_eigenvalue_scaled": -6.123551835667546e-11,
+        "sdp_dual_witness_shift_scaled": 1.6123551924689543e-10,
+        "sdp_input_lower": 0.005741572724110758,
+        "sdp_repaired_dual_upper": 0.005741572729205013,
+        "sdp_primal_status": "optimal",
+        "sdp_dual_status": "optimal",
+        "sdp_solver": "SCS"
+      }
+    },
+    {
+      "source": "results/matched_pulse_calibration_sweep/100us/smooth_detuning_0.01.npz",
+      "sha256": "70b59d6ef62d049f89ef10752411e0c5ee775b70000fd278b4f971567efdaf8d",
+      "projection": {
+        "iterations": 5,
+        "min_choi_eigenvalue": -2.088427073457627e-12,
+        "tp_frobenius_error": 1.1102230421483348e-16,
+        "relative_final_step": 5.12546795052502e-12
+      },
+      "generator_fit_relative_residual": 1.813410388445064e-13,
+      "generator_exponential_relative_residual": 1.1208360140005058e-15,
+      "diamond_distance_bounds": {
+        "choi_trace_distance": 0.00031353707122614685,
+        "diamond_lower_choi": 0.00031353707122614685,
+        "diamond_upper_simple": 0.0012541482849045874,
+        "diamond_upper_abs_choi": 0.00031385933011349903
+      },
+      "fresh_endpoint_diamond_sdp": null
+    },
+    {
+      "source": "results/matched_pulse_calibration_sweep/100us/smooth_detuning_1.npz",
+      "sha256": "e172dff602f9d44da77629cf594f802845979d515675e0f9ab0ac409b539940b",
+      "projection": {
+        "iterations": 5,
+        "min_choi_eigenvalue": -4.5962081119385604e-12,
+        "tp_frobenius_error": 1.570092655703475e-16,
+        "relative_final_step": 9.24709892073884e-12
+      },
+      "generator_fit_relative_residual": 6.078864920088224e-14,
+      "generator_exponential_relative_residual": 1.1650066324788786e-15,
+      "diamond_distance_bounds": {
+        "choi_trace_distance": 0.00038857075767238883,
+        "diamond_lower_choi": 0.00038857075767238883,
+        "diamond_upper_simple": 0.0015542830306895553,
+        "diamond_upper_abs_choi": 0.00038871388273153577
+      },
+      "fresh_endpoint_diamond_sdp": null
+    },
+    {
+      "source": "results/matched_pulse_calibration_sweep/100us/smooth_detuning_2.npz",
+      "sha256": "76255e18723ce460a48c5e42b99bab2847c030a8cc07c8258760e61e54eceb8a",
+      "projection": {
+        "iterations": 5,
+        "min_choi_eigenvalue": -4.342926349961191e-12,
+        "tp_frobenius_error": 1.5700925595816564e-16,
+        "relative_final_step": 8.729774592450954e-12
+      },
+      "generator_fit_relative_residual": 8.658491641760474e-14,
+      "generator_exponential_relative_residual": 1.1008884039747783e-15,
+      "diamond_distance_bounds": {
+        "choi_trace_distance": 0.0004649089977307245,
+        "diamond_lower_choi": 0.0004649089977307245,
+        "diamond_upper_simple": 0.001859635990922898,
+        "diamond_upper_abs_choi": 0.0004651157222398748
+      },
+      "fresh_endpoint_diamond_sdp": null
+    },
+    {
+      "source": "results/matched_pulse_calibration_sweep/100us/smooth_detuning_3.npz",
+      "sha256": "323eeb2c3872b192679207b265eae2bdb92d7e542587467449d05482bf8eb7fd",
+      "projection": {
+        "iterations": 1,
+        "min_choi_eigenvalue": 1.3272516695888906e-07,
+        "tp_frobenius_error": 7.394796996629087e-20,
+        "relative_final_step": 7.932005876787354e-16
+      },
+      "generator_fit_relative_residual": 3.102930112363352e-14,
+      "generator_exponential_relative_residual": 1.3533770857897719e-15,
+      "diamond_distance_bounds": {
+        "choi_trace_distance": 0.0005402613432895975,
+        "diamond_lower_choi": 0.0005402613432895975,
+        "diamond_upper_simple": 0.00216104537315839,
+        "diamond_upper_abs_choi": 0.0005404166667276718
+      },
+      "fresh_endpoint_diamond_sdp": null
+    },
+    {
+      "source": "results/matched_pulse_calibration_sweep/100us/smooth_detuning_4.npz",
+      "sha256": "5a23eacf185e063a1f37b9799cff4705403b85c4c21a7881c2e1084ed96663b8",
+      "projection": {
+        "iterations": 1,
+        "min_choi_eigenvalue": 4.850884355839999e-08,
+        "tp_frobenius_error": 1.1102232258876391e-16,
+        "relative_final_step": 7.00719237496748e-16
+      },
+      "generator_fit_relative_residual": 2.0521885170824414e-14,
+      "generator_exponential_relative_residual": 1.0060008135449039e-15,
+      "diamond_distance_bounds": {
+        "choi_trace_distance": 0.0006167408849266049,
+        "diamond_lower_choi": 0.0006167408849266049,
+        "diamond_upper_simple": 0.0024669635397064197,
+        "diamond_upper_abs_choi": 0.000616931912788168
+      },
+      "fresh_endpoint_diamond_sdp": {
+        "diamond_sdp_lower": 0.0006167409041731536,
+        "diamond_sdp_upper": 0.0006167409046368143,
+        "diamond_distance_estimate": 0.000616740904404984,
+        "diamond_sdp_gap": 4.636606853666847e-13,
+        "diamond_sdp_relative_gap": 7.517916873694711e-10,
+        "sdp_accepted": true,
+        "sdp_primal_objective_distance": 0.0006167409041711418,
+        "sdp_dual_objective_distance": 0.0006167409041669581,
+        "sdp_primal_min_constraint_eigenvalue_scaled": -2.1268558808505403e-09,
+        "sdp_primal_trace_error": 2.0586155002888518e-10,
+        "sdp_dual_min_constraint_eigenvalue_scaled": -1.2024179520093367e-10,
+        "sdp_dual_witness_shift_scaled": 2.2024424384718097e-10,
+        "sdp_input_lower": 0.0006167409041731536,
+        "sdp_repaired_dual_upper": 0.0006167409046368143,
+        "sdp_primal_status": "optimal",
+        "sdp_dual_status": "optimal",
+        "sdp_solver": "SCS"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "nominal_rectangular_full_0077",
+  "condition": "nominal_rectangular",
+  "stage": "new_condition",
+  "basis": "z",
+  "model": "full",
+  "backend": "Aer statevector",
+  "batch": 77,
+  "seed": 3216260616,
+  "shots": 64,
+  "failures": 2,
+  "sampling_s": 83.80197941699953,
+  "postprocess_s": 0.0005505820008693263,
+  "compile_s": 0.0,
+  "completed_at": "2026-12-19T02:20:59.708347+09:00"
+}

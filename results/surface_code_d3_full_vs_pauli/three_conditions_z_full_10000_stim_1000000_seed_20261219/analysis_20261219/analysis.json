@@ -1,0 +1,344 @@
+{
+  "audit": {
+    "complete": true,
+    "checkpoint_batches": 334,
+    "reused_batches": 167,
+    "total_batches": 501,
+    "new_seeds_including_validation": 338,
+    "all_source_input_channel_and_circuit_hashes_match": true,
+    "saved_counts_and_intervals_reproduced": true,
+    "reused_baseline_counted_once": true
+  },
+  "conditions": {
+    "distance": 3,
+    "rounds": 3,
+    "basis": "z",
+    "n_bar": 4.0,
+    "gate_time_s": 0.0001,
+    "full_shots_each": 10000,
+    "stim_shots_each": 1000000
+  },
+  "ler": [
+    {
+      "condition": "calibrated_hughes",
+      "model": "full",
+      "shots": 10000,
+      "failures": 113,
+      "ler": 0.0113,
+      "ci95_low": 0.009407908789373,
+      "ci95_high": 0.013567411218126303
+    },
+    {
+      "condition": "calibrated_hughes",
+      "model": "twirled_stim",
+      "shots": 1000000,
+      "failures": 12378,
+      "ler": 0.012378,
+      "ci95_low": 0.012163160604952433,
+      "ci95_high": 0.012596585740322267
+    },
+    {
+      "condition": "calibrated_rectangular",
+      "model": "full",
+      "shots": 10000,
+      "failures": 228,
+      "ler": 0.0228,
+      "ci95_low": 0.020052523375582592,
+      "ci95_high": 0.025913964669391148
+    },
+    {
+      "condition": "calibrated_rectangular",
+      "model": "twirled_stim",
+      "shots": 1000000,
+      "failures": 24690,
+      "ler": 0.02469,
+      "ci95_low": 0.024387676475257896,
+      "ci95_high": 0.024995975278298176
+    },
+    {
+      "condition": "nominal_rectangular",
+      "model": "full",
+      "shots": 10000,
+      "failures": 459,
+      "ler": 0.0459,
+      "ci95_low": 0.04196987371736925,
+      "ci95_high": 0.05017887360287923
+    },
+    {
+      "condition": "nominal_rectangular",
+      "model": "twirled_stim",
+      "shots": 1000000,
+      "failures": 44117,
+      "ler": 0.044117,
+      "ci95_low": 0.04371625974001469,
+      "ci95_high": 0.04452124275807374
+    }
+  ],
+  "full_minus_pauli": [
+    {
+      "condition": "nominal_rectangular",
+      "left_shots": 10000,
+      "right_shots": 1000000,
+      "left_ler": 0.0459,
+      "right_ler": 0.044117,
+      "delta": 0.0017829999999999999,
+      "delta_ci95_low": -0.0021678612738085436,
+      "delta_ci95_high": 0.0060805984067138896,
+      "risk_ratio": 1.040415259423805,
+      "risk_ratio_log_ci95_low": 0.9510357032696672,
+      "risk_ratio_log_ci95_high": 1.1381948209939807,
+      "relative_reduction": -0.04041525942380497,
+      "fisher_p": 0.39176526596767025,
+      "fisher_p_underflow": false,
+      "difference_resolved_95": false,
+      "fisher_p_holm_three_conditions": 0.7301095369759866
+    },
+    {
+      "condition": "calibrated_rectangular",
+      "left_shots": 10000,
+      "right_shots": 1000000,
+      "left_ler": 0.0228,
+      "right_ler": 0.02469,
+      "delta": -0.0018899999999999993,
+      "delta_ci95_low": -0.004654461732896608,
+      "delta_ci95_high": 0.0012386059956199036,
+      "risk_ratio": 0.9234507897934386,
+      "risk_ratio_log_ci95_low": 0.8117675609721052,
+      "risk_ratio_log_ci95_high": 1.0504994313260432,
+      "relative_reduction": 0.07654921020656136,
+      "fisher_p": 0.24336984565866218,
+      "fisher_p_underflow": false,
+      "difference_resolved_95": false,
+      "fisher_p_holm_three_conditions": 0.7301095369759866
+    },
+    {
+      "condition": "calibrated_hughes",
+      "left_shots": 10000,
+      "right_shots": 1000000,
+      "left_ler": 0.0113,
+      "right_ler": 0.012378,
+      "delta": -0.0010780000000000008,
+      "delta_ci95_low": -0.0029826755301636493,
+      "delta_ci95_high": 0.0011995665956782493,
+      "risk_ratio": 0.9129100016157699,
+      "risk_ratio_log_ci95_low": 0.7593555172700478,
+      "risk_ratio_log_ci95_high": 1.0975157908199187,
+      "relative_reduction": 0.08708999838423015,
+      "fisher_p": 0.3628887495058683,
+      "fisher_p_underflow": false,
+      "difference_resolved_95": false,
+      "fisher_p_holm_three_conditions": 0.7301095369759866
+    }
+  ],
+  "condition_comparisons": [
+    {
+      "left_condition": "calibrated_rectangular",
+      "right_condition": "nominal_rectangular",
+      "model": "full",
+      "left_shots": 10000,
+      "right_shots": 10000,
+      "left_ler": 0.0228,
+      "right_ler": 0.0459,
+      "delta": -0.023100000000000002,
+      "delta_ci95_low": -0.02818501594010646,
+      "delta_ci95_high": -0.018085753440481682,
+      "risk_ratio": 0.4967320261437908,
+      "risk_ratio_log_ci95_low": 0.42482938813416343,
+      "risk_ratio_log_ci95_high": 0.5808042303302072,
+      "relative_reduction": 0.5032679738562091,
+      "fisher_p": 2.0102768880305295e-19,
+      "fisher_p_underflow": false,
+      "difference_resolved_95": true,
+      "fisher_p_holm_three_pairs_per_model": 4.020553776061059e-19
+    },
+    {
+      "left_condition": "calibrated_rectangular",
+      "right_condition": "nominal_rectangular",
+      "model": "twirled_stim",
+      "left_shots": 1000000,
+      "right_shots": 1000000,
+      "left_ler": 0.02469,
+      "right_ler": 0.044117,
+      "delta": -0.019427000000000003,
+      "delta_ci95_low": -0.01993178878857157,
+      "delta_ci95_high": -0.018922803979683753,
+      "risk_ratio": 0.5596482081737199,
+      "risk_ratio_log_ci95_low": 0.5511347638523612,
+      "risk_ratio_log_ci95_high": 0.5682931606832144,
+      "relative_reduction": 0.44035179182628015,
+      "fisher_p": 0.0,
+      "fisher_p_underflow": true,
+      "difference_resolved_95": true,
+      "fisher_p_holm_three_pairs_per_model": 0.0
+    },
+    {
+      "left_condition": "calibrated_hughes",
+      "right_condition": "nominal_rectangular",
+      "model": "full",
+      "left_shots": 10000,
+      "right_shots": 10000,
+      "left_ler": 0.0113,
+      "right_ler": 0.0459,
+      "delta": -0.034600000000000006,
+      "delta_ci95_low": -0.039278543412083367,
+      "delta_ci95_high": -0.03006270496556484,
+      "risk_ratio": 0.24618736383442263,
+      "risk_ratio_log_ci95_low": 0.20076631957636476,
+      "risk_ratio_log_ci95_high": 0.30188439096573194,
+      "relative_reduction": 0.7538126361655774,
+      "fisher_p": 9.541132891779595e-52,
+      "fisher_p_underflow": false,
+      "difference_resolved_95": true,
+      "fisher_p_holm_three_pairs_per_model": 2.862339867533878e-51
+    },
+    {
+      "left_condition": "calibrated_hughes",
+      "right_condition": "nominal_rectangular",
+      "model": "twirled_stim",
+      "left_shots": 1000000,
+      "right_shots": 1000000,
+      "left_ler": 0.012378,
+      "right_ler": 0.044117,
+      "delta": -0.031739,
+      "delta_ci95_low": -0.03219678616527749,
+      "delta_ci95_high": -0.03128252165238061,
+      "risk_ratio": 0.2805721150576875,
+      "risk_ratio_log_ci95_low": 0.2750874442334258,
+      "risk_ratio_log_ci95_high": 0.28616613879747144,
+      "relative_reduction": 0.7194278849423126,
+      "fisher_p": 0.0,
+      "fisher_p_underflow": true,
+      "difference_resolved_95": true,
+      "fisher_p_holm_three_pairs_per_model": 0.0
+    },
+    {
+      "left_condition": "calibrated_hughes",
+      "right_condition": "calibrated_rectangular",
+      "model": "full",
+      "left_shots": 10000,
+      "right_shots": 10000,
+      "left_ler": 0.0113,
+      "right_ler": 0.0228,
+      "delta": -0.011500000000000002,
+      "delta_ci95_low": -0.015143732305143761,
+      "delta_ci95_high": -0.007937728051677542,
+      "risk_ratio": 0.49561403508771923,
+      "risk_ratio_log_ci95_low": 0.3962407909420851,
+      "risk_ratio_log_ci95_high": 0.6199090991917411,
+      "relative_reduction": 0.5043859649122808,
+      "fisher_p": 3.2854399062547223e-10,
+      "fisher_p_underflow": false,
+      "difference_resolved_95": true,
+      "fisher_p_holm_three_pairs_per_model": 3.2854399062547223e-10
+    },
+    {
+      "left_condition": "calibrated_hughes",
+      "right_condition": "calibrated_rectangular",
+      "model": "twirled_stim",
+      "left_shots": 1000000,
+      "right_shots": 1000000,
+      "left_ler": 0.012378,
+      "right_ler": 0.02469,
+      "delta": -0.012312,
+      "delta_ci95_low": -0.012685867405097116,
+      "delta_ci95_high": -0.011938932660924701,
+      "risk_ratio": 0.5013365735115431,
+      "risk_ratio_log_ci95_low": 0.4907186233223208,
+      "risk_ratio_log_ci95_high": 0.5121842701600654,
+      "relative_reduction": 0.49866342648845685,
+      "fisher_p": 0.0,
+      "fisher_p_underflow": true,
+      "difference_resolved_95": true,
+      "fisher_p_holm_three_pairs_per_model": 0.0
+    }
+  ],
+  "variance": [
+    {
+      "condition": "nominal_rectangular",
+      "full_variance": 4.379319e-06,
+      "pauli_variance": 4.2170690311000006e-08,
+      "full_fraction_of_difference_variance": 0.9904623343568094
+    },
+    {
+      "condition": "calibrated_rectangular",
+      "full_variance": 2.228016e-06,
+      "pauli_variance": 2.4080403900000003e-08,
+      "full_fraction_of_difference_variance": 0.9893075607872294
+    },
+    {
+      "condition": "calibrated_hughes",
+      "full_variance": 1.1172309999999999e-06,
+      "pauli_variance": 1.2224785116e-08,
+      "full_fraction_of_difference_variance": 0.989176393377148
+    }
+  ],
+  "gap_changes_approximate_wald": [
+    {
+      "left_condition": "calibrated_rectangular",
+      "right_condition": "nominal_rectangular",
+      "gap_change": -0.003672999999999999,
+      "approx_wald_ci95_low": -0.008736230803278523,
+      "approx_wald_ci95_high": 0.0013902308032785245
+    },
+    {
+      "left_condition": "calibrated_hughes",
+      "right_condition": "nominal_rectangular",
+      "gap_change": -0.0028610000000000007,
+      "approx_wald_ci95_low": -0.007478762278395368,
+      "approx_wald_ci95_high": 0.001756762278395367
+    },
+    {
+      "left_condition": "calibrated_hughes",
+      "right_condition": "calibrated_rectangular",
+      "gap_change": 0.0008119999999999985,
+      "approx_wald_ci95_low": -0.0027921772270704226,
+      "approx_wald_ci95_high": 0.00441617722707042
+    }
+  ],
+  "channel_diagnostics": [
+    {
+      "condition": "nominal_rectangular",
+      "chi_offdiagonal_frobenius_norm": 0.1010827357430888,
+      "single_gate_average_infidelity": 0.0122791781882237
+    },
+    {
+      "condition": "calibrated_rectangular",
+      "chi_offdiagonal_frobenius_norm": 0.0055531552302979,
+      "single_gate_average_infidelity": 0.0093659482523956
+    },
+    {
+      "condition": "calibrated_hughes",
+      "chi_offdiagonal_frobenius_norm": 0.0004203193786427,
+      "single_gate_average_infidelity": 0.0051899502682271
+    }
+  ],
+  "timing_hours": {
+    "nominal_rectangular": 3.6180677307630593,
+    "calibrated_rectangular": 3.655094848931391,
+    "calibrated_hughes": 3.5600809271155556
+  },
+  "methods": {
+    "rate_ci": "Wilson 95%",
+    "difference_ci": "Newcombe 95% (independent groups)",
+    "risk_ratio_ci": "Approximate log risk-ratio 95% CI",
+    "tests": "Two-sided Fisher exact; Holm within each stated three-test family",
+    "zero_p_values": "Numerical underflow for extremely small p-values, not an exactly zero probability",
+    "gap_change_ci": "Independent four-group Wald approximation; exploratory"
+  },
+  "limitations": [
+    "Z readout for d=3 and 3 rounds only; not a logical channel metric or threshold study",
+    "Different conditions use condition-specific Pauli-derived MWPM weights; same decoder within each full/Pauli pair",
+    "Failure to reject full=Pauli is not equivalence; no equivalence margin was specified",
+    "Mechanism of reduced non-Pauli contribution cannot be inferred from these LERs alone",
+    "Baseline was extended after inspecting earlier data; inference is exploratory"
+  ],
+  "inputs_sha256": {
+    "manifest.json": "619b4eb7f5cb9f1a9d350b26225f49b11f2348a66c65438aeba91a70deaf3517",
+    "metadata.json": "8f10d3ef7247b5c24a8c6cde835b176db6d47e5448a6aff6123af340a5daf063",
+    "batches.csv": "6d4852f434f8c61fb0d05f4749025ad364cb4598b1021bc81064d673819aa85b",
+    "ler_summary.csv": "e2d9d11bd00349fa58c872bf7877998d386bbf69f45ecca8c0256432d441ce2b",
+    "full_minus_twirled.csv": "35af70865b5ebba6ec908c5891ee59de21a272a5597d420ccf362bd31ee73180",
+    "condition_comparisons.csv": "65cd6911cb191edfa3adfcfd5701d0eeed6be786f3da37a1eb45948eab4811f1",
+    "channel_summary.csv": "d5170ecb93ce427fa06eca28f2211acd75f03b892c8fc2910f95a85ce3cf401e"
+  }
+}

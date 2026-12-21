@@ -20,3 +20,4 @@
 - [single_mode_ms_gate_infidelity](single_mode_ms_gate_infidelity.ipynb)
 - [smooth_detuning_laser_MS_comparison](smooth_detuning_laser_MS_comparison.ipynb)
 - [smooth_detuning_noise_ablation](smooth_detuning_noise_ablation.ipynb)
+- [surface_code_d3_full_vs_pauli](surface_code_d3_full_vs_pauli.ipynb) — 距離3・3ラウンドのZメモリ、nbar=4・100 µs。校正なし矩形と較正済みHughesに、それぞれfull 1万shots／Pauli twirl（Stim）100万shotsを新規計算し、較正済み矩形の完了済み同数shotsを再利用して3条件を比較します。条件内ではfull／Pauliに同じデコーダを使用し、条件間では各Pauli確率に合わせたMWPM重みを使います。3条件版は未実行で、`RUN_NEW_CONDITIONS=True`で開始・batch保存から再開できます。

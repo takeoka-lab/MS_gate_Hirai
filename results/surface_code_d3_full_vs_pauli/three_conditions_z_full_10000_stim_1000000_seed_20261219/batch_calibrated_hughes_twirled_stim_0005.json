@@ -1,0 +1,16 @@
+{
+  "task_id": "calibrated_hughes_twirled_stim_0005",
+  "condition": "calibrated_hughes",
+  "stage": "new_condition",
+  "basis": "z",
+  "model": "twirled_stim",
+  "backend": "Stim",
+  "batch": 5,
+  "seed": 99390475,
+  "shots": 100000,
+  "failures": 1207,
+  "sampling_s": 0.011202917001355672,
+  "postprocess_s": 0.01926458299931255,
+  "compile_s": 3.004199970746413e-05,
+  "completed_at": "2026-12-19T00:30:48.491015+09:00"
+}

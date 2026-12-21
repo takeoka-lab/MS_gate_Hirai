@@ -1,0 +1,74 @@
+{
+  "n_bar": 4.0,
+  "gate_time_us": 100,
+  "pauli_labels": [
+    "II",
+    "IX",
+    "IY",
+    "IZ",
+    "XI",
+    "XX",
+    "XY",
+    "XZ",
+    "YI",
+    "YX",
+    "YY",
+    "YZ",
+    "ZI",
+    "ZX",
+    "ZY",
+    "ZZ"
+  ],
+  "convention": "Saved trace-one QuTiP Pauli convention, as in Results.ipynb",
+  "channel": "N_post = S_actual @ inverse(S_ideal)",
+  "display": "II,II masked; remaining matrix entries unchanged; shared scale within each figure",
+  "conditions": {
+    "standard_nominal": {
+      "source": "results/matched_pulse_calibration_sweep/100us/standard_nominal_4.npz",
+      "sha256": "4e98a6dcbd7b42043ccd9880fb6778dfcc6f0e447411bbdd47b2a87c87e67227",
+      "amplitude_scale": 1.0,
+      "chi_II_II": 0.9846510272647192,
+      "hxx": 0.07269409806140713,
+      "infidelity_percent": 1.2279178188224371,
+      "real_chi_II_XX": -0.0024247783423365253,
+      "imag_chi_II_XX": 0.07139388511279156,
+      "hermiticity_error": 3.242925744805974e-16,
+      "minimum_eigenvalue": 5.369328576691495e-08
+    },
+    "standard": {
+      "source": "results/matched_pulse_calibration_sweep/100us/standard_4.npz",
+      "sha256": "425c4043c38bbd15b6abeed0dd18f97f686a1a414dfc346ab76c26747338ca0d",
+      "amplitude_scale": 1.049773033019913,
+      "chi_II_II": 0.9882925646845059,
+      "hxx": 0.00041605286224423796,
+      "infidelity_percent": 0.9365948252395562,
+      "real_chi_II_XX": -0.0027606534241720387,
+      "imag_chi_II_XX": 0.00040903792631425084,
+      "hermiticity_error": 3.010098288151182e-16,
+      "minimum_eigenvalue": 5.401532044525722e-08
+    },
+    "smooth_detuning": {
+      "source": "results/matched_pulse_calibration_sweep/100us/smooth_detuning_4.npz",
+      "sha256": "5a23eacf185e063a1f37b9799cff4705403b85c4c21a7881c2e1084ed96663b8",
+      "amplitude_scale": 1.0466869763675324,
+      "chi_II_II": 0.9935125621647148,
+      "hxx": -2.1053349861076606e-05,
+      "infidelity_percent": 0.5189950268227861,
+      "real_chi_II_XX": -0.00019180555974699945,
+      "imag_chi_II_XX": -2.0810001740119458e-05,
+      "hermiticity_error": 5.871585959980052e-16,
+      "minimum_eigenvalue": 1.2127210969606563e-08
+    }
+  },
+  "plots": [
+    {
+      "stem": "chi_error_nominal_rect_vs_calibrated_hughes_nbar_4_100us_no_headings_large_labels_clean",
+      "colour_limit": 0.1,
+      "linear_threshold": 1e-06,
+      "headings": false,
+      "axis_label_fontsize": 20,
+      "tick_label_fontsize": 16,
+      "annotations": false
+    }
+  ]
+}

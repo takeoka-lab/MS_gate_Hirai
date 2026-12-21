@@ -1,0 +1,146 @@
+{
+  "gate_time_us": 100,
+  "noise": "All four nominal noise sources on; fixed photon-scattering rates",
+  "before_source": "results/noise_rate_nbar_sweep/sensitivity_vs_nominal.csv",
+  "before_selection": "noise_source == motional_heating and multiplier == 1",
+  "after_source": "results/matched_pulse_calibration_sweep/100us/smooth_detuning_*.npz",
+  "calibration": "Hughes amplitude calibrated separately at each n_bar",
+  "definition": "infidelity_percent = 100*(1-F_avg)",
+  "sources_and_validation": [
+    {
+      "n_bar": 0.01,
+      "matched_nominal": {
+        "source": "results/matched_pulse_calibration_sweep/100us/standard_nominal_0.01.npz",
+        "sha256": "0a03b895dbf58c73c6f74ba4cdaf4801b27feea8d896b5b1e4269bdb1e0b4079",
+        "amplitude_scale": 1.0,
+        "infidelity_percent": 0.19461670186899482,
+        "projection_status": {
+          "iterations": 1,
+          "min_choi_eigenvalue": 1.5108453511745662e-07,
+          "tp_frobenius_error": 1.1102465472639945e-16,
+          "relative_final_step": 7.558044187959981e-16
+        }
+      },
+      "calibrated_hughes": {
+        "source": "results/matched_pulse_calibration_sweep/100us/smooth_detuning_0.01.npz",
+        "sha256": "70b59d6ef62d049f89ef10752411e0c5ee775b70000fd278b4f971567efdaf8d",
+        "amplitude_scale": 1.0055411306148778,
+        "infidelity_percent": 0.08939321433928171,
+        "projection_status": {
+          "iterations": 5,
+          "min_choi_eigenvalue": -2.088427073457627e-12,
+          "tp_frobenius_error": 1.1102230421483348e-16,
+          "relative_final_step": 5.12546795052502e-12
+        }
+      }
+    },
+    {
+      "n_bar": 1.0,
+      "matched_nominal": {
+        "source": "results/matched_pulse_calibration_sweep/100us/standard_nominal_1.npz",
+        "sha256": "ac149ebfceef0db9770e92af74a26808c9e5b88f1efa63ec9ef8a472fef1cf13",
+        "amplitude_scale": 1.0,
+        "infidelity_percent": 0.3643656026722297,
+        "projection_status": {
+          "iterations": 1,
+          "min_choi_eigenvalue": 1.937752712245521e-07,
+          "tp_frobenius_error": 1.0877885521520504e-17,
+          "relative_final_step": 9.712155470712557e-16
+        }
+      },
+      "calibrated_hughes": {
+        "source": "results/matched_pulse_calibration_sweep/100us/smooth_detuning_1.npz",
+        "sha256": "e172dff602f9d44da77629cf594f802845979d515675e0f9ab0ac409b539940b",
+        "amplitude_scale": 1.0155788178406235,
+        "infidelity_percent": 0.13515290209260122,
+        "projection_status": {
+          "iterations": 5,
+          "min_choi_eigenvalue": -4.5962081119385604e-12,
+          "tp_frobenius_error": 1.570092655703475e-16,
+          "relative_final_step": 9.24709892073884e-12
+        }
+      }
+    },
+    {
+      "n_bar": 2.0,
+      "matched_nominal": {
+        "source": "results/matched_pulse_calibration_sweep/100us/standard_nominal_2.npz",
+        "sha256": "b7d05b46325c012bc54b1b69d3443c6cf48ffeb302f7b5e04f441c6e2cf5af79",
+        "amplitude_scale": 1.0,
+        "infidelity_percent": 0.597970199687019,
+        "projection_status": {
+          "iterations": 1,
+          "min_choi_eigenvalue": 2.053538023594319e-07,
+          "tp_frobenius_error": 2.2236359122240444e-16,
+          "relative_final_step": 5.869035371654935e-16
+        }
+      },
+      "calibrated_hughes": {
+        "source": "results/matched_pulse_calibration_sweep/100us/smooth_detuning_2.npz",
+        "sha256": "76255e18723ce460a48c5e42b99bab2847c030a8cc07c8258760e61e54eceb8a",
+        "amplitude_scale": 1.025840173508537,
+        "infidelity_percent": 0.2219405369289973,
+        "projection_status": {
+          "iterations": 5,
+          "min_choi_eigenvalue": -4.342926349961191e-12,
+          "tp_frobenius_error": 1.5700925595816564e-16,
+          "relative_final_step": 8.729774592450954e-12
+        }
+      }
+    },
+    {
+      "n_bar": 3.0,
+      "matched_nominal": {
+        "source": "results/matched_pulse_calibration_sweep/100us/standard_nominal_3.npz",
+        "sha256": "e654a52f271ec4882513027c652b9231ee804fb337658aabd69efd6847c655ae",
+        "amplitude_scale": 1.0,
+        "infidelity_percent": 0.8876310330095372,
+        "projection_status": {
+          "iterations": 1,
+          "min_choi_eigenvalue": 2.1113747572753346e-07,
+          "tp_frobenius_error": 9.852682124021289e-18,
+          "relative_final_step": 8.718962475476767e-16
+        }
+      },
+      "calibrated_hughes": {
+        "source": "results/matched_pulse_calibration_sweep/100us/smooth_detuning_3.npz",
+        "sha256": "323eeb2c3872b192679207b265eae2bdb92d7e542587467449d05482bf8eb7fd",
+        "amplitude_scale": 1.0362125110914902,
+        "infidelity_percent": 0.3497800676451668,
+        "projection_status": {
+          "iterations": 1,
+          "min_choi_eigenvalue": 1.3272516695888906e-07,
+          "tp_frobenius_error": 7.394796996629087e-20,
+          "relative_final_step": 7.932005876787354e-16
+        }
+      }
+    },
+    {
+      "n_bar": 4.0,
+      "matched_nominal": {
+        "source": "results/matched_pulse_calibration_sweep/100us/standard_nominal_4.npz",
+        "sha256": "4e98a6dcbd7b42043ccd9880fb6778dfcc6f0e447411bbdd47b2a87c87e67227",
+        "amplitude_scale": 1.0,
+        "infidelity_percent": 1.2279178188224371,
+        "projection_status": {
+          "iterations": 1,
+          "min_choi_eigenvalue": 2.1477314304620703e-07,
+          "tp_frobenius_error": 2.222463152319447e-16,
+          "relative_final_step": 8.227846121047123e-16
+        }
+      },
+      "calibrated_hughes": {
+        "source": "results/matched_pulse_calibration_sweep/100us/smooth_detuning_4.npz",
+        "sha256": "5a23eacf185e063a1f37b9799cff4705403b85c4c21a7881c2e1084ed96663b8",
+        "amplitude_scale": 1.0466869763675324,
+        "infidelity_percent": 0.5189950268227861,
+        "projection_status": {
+          "iterations": 1,
+          "min_choi_eigenvalue": 4.850884355839999e-08,
+          "tp_frobenius_error": 1.1102232258876391e-16,
+          "relative_final_step": 7.00719237496748e-16
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "calibrated_hughes_full_0082",
+  "condition": "calibrated_hughes",
+  "stage": "new_condition",
+  "basis": "z",
+  "model": "full",
+  "backend": "Aer statevector",
+  "batch": 82,
+  "seed": 2679004577,
+  "shots": 64,
+  "failures": 1,
+  "sampling_s": 82.51718175000133,
+  "postprocess_s": 0.0005739179978263564,
+  "compile_s": 0.0,
+  "completed_at": "2026-12-19T06:16:28.971895+09:00"
+}

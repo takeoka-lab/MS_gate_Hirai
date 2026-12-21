@@ -1,0 +1,16 @@
+{
+  "task_id": "stim_0001",
+  "stream": "stim_reference",
+  "stage": "extension",
+  "basis": "z",
+  "model": "twirled_stim",
+  "backend": "Stim",
+  "batch": 1,
+  "seed": 1531476613,
+  "shots": 100000,
+  "failures": 2465,
+  "sampling_s": 0.01512774999901012,
+  "postprocess_s": 0.027543917000002693,
+  "compile_s": 0.00036575000012817327,
+  "completed_at": "2026-12-17T23:27:19.034380+09:00"
+}

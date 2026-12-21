@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "ideal_shots": 16,
+  "warmup_shots": 2,
+  "ideal_check_s": 2.731255833000006,
+  "warmup_s": 2.6416148329999984,
+  "seeds": {
+    "ideal_check": 3713706231,
+    "warmup": 1933701278
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "Rectangular": {
+    "calibration_file": "results/bowers_hughes_optimized/T100_n4_rect_calibrated.npz",
+    "scale": 1.0497592977836794,
+    "peak_drive_khz": 2.624398244459199,
+    "detuning_min_khz": 10.0,
+    "detuning_max_khz": 10.0,
+    "reference_duration_us": 99.99999999999999,
+    "reference_detuning_min_hz": 10000.0
+  },
+  "Hughes": {
+    "calibration_file": "results/bowers_hughes_optimized/T100_n4_hughes_calibrated.npz",
+    "scale": 1.0465674017479256,
+    "peak_drive_khz": 7.08944757944045,
+    "detuning_min_khz": 50.23199315368601,
+    "detuning_max_khz": 903.2000000000002,
+    "reference_duration_us": 225.8,
+    "reference_detuning_min_hz": 22246.232574705937
+  },
+  "Bowers": {
+    "calibration_file": "results/bowers_hughes_optimized/T100_n4_ramp_calibrated.npz",
+    "scale": 1.0578920388338058,
+    "peak_drive_khz": 11.974963927404506,
+    "detuning_min_khz": 161.40696832649095,
+    "detuning_max_khz": 1617.8900000000003,
+    "reference_duration_us": 1054.0,
+    "reference_detuning_min_hz": 15313.754110672764
+  },
+  "width_cm": 20.51,
+  "height_cm": 14.7,
+  "png_dpi": 600,
+  "gate_time_us": 100,
+  "n_bar": 4,
+  "waveform_source": "notebooks/bowers_ramped_ms_gate.ipynb",
+  "conventions": [
+    "Signed effective drive A in the repository optical MS Hamiltonian.",
+    "Positive detuning; all three waveforms have a duration of 100 us.",
+    "Rectangular drive is calibrated at nbar=4; detuning remains 10 kHz.",
+    "Bowers ideal spin echo represented by the second-arm force sign reversal.",
+    "Bowers endpoint smoothing uses the notebook's 10% reciprocal-ramp caps.",
+    "Saved amplitude calibrations are applied; no QPT simulations rerun."
+  ],
+  "references": [
+    "https://arxiv.org/html/2510.17286",
+    "https://arxiv.org/html/2511.14364"
+  ]
+}

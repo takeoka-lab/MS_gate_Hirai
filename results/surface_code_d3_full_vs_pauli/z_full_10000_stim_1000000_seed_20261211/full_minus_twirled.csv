@@ -1,0 +1,2 @@
+basis,full_shots,stim_shots,full_ler,twirled_ler,delta,delta_ci95_low,delta_ci95_high,full_over_twirled,complete,difference_resolved_95
+z,10000,1000000,0.0228,0.02469,-0.0018899999999999993,-0.004654461732896608,0.0012386059956199036,0.9234507897934386,True,False

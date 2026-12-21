@@ -1,0 +1,88 @@
+{
+  "source_run": "results/surface_code_d3_full_vs_pauli/z_full_10000_stim_1000000_seed_20261211",
+  "condition": "calibrated_rectangular",
+  "n_bar": 4.0,
+  "gate_time_s": 0.0001,
+  "distance": 3,
+  "rounds": 3,
+  "basis": "z",
+  "metric": "whole-experiment corrected logical Z readout failure probability",
+  "source_files_sha256": {
+    "manifest.json": "10b81caca012a2e5fc31656575a49e89735367565b0becfc8f040e9d8b989218",
+    "ler_summary.csv": "874fd6220d073be9600c9ed21be3b5cd154f582b59c3499b043e43b4f3f0aad2",
+    "full_minus_twirled.csv": "e0436ed3f29f6681221db1095658aed1d29f3641b47d40d9c42482648a5fcad0",
+    "batches.csv": "7c7a4bb0e5ec0258cda5d555fa0478755d0dbb0b4cc0ba896560171c28c095ab"
+  },
+  "integrity": {
+    "all_135_planned_checkpoints_complete": true,
+    "full_existing_shots": 2048,
+    "full_additional_shots": 7952,
+    "full_total_shots": 10000,
+    "stim_shots": 1000000,
+    "source_hashes_verified": true,
+    "new_seeds_disjoint_from_old": true,
+    "pooled_batch_seeds_unique": true,
+    "saved_intervals_recomputed": true
+  },
+  "comparisons": [
+    {
+      "model": "full_existing",
+      "full_shots": 2048,
+      "full_failures": 57,
+      "stim_shots": 1000000,
+      "stim_failures": 24690,
+      "full_ler": 0.02783203125,
+      "stim_ler": 0.02469,
+      "delta": 0.00314203125,
+      "delta_ci95_low": -0.003153468368758873,
+      "delta_ci95_high": 0.011203747978766207,
+      "rate_ratio": 1.1272592648845687,
+      "nominal_fisher_two_sided_p": 0.35367685231389173
+    },
+    {
+      "model": "full_additional",
+      "full_shots": 7952,
+      "full_failures": 171,
+      "stim_shots": 1000000,
+      "stim_failures": 24690,
+      "full_ler": 0.0215040241448692,
+      "stim_ler": 0.02469,
+      "delta": -0.0031859758551308,
+      "delta_ci95_low": -0.0061665023360184534,
+      "delta_ci95_high": 0.0002541947554744865,
+      "rate_ratio": 0.8709608807156419,
+      "nominal_fisher_two_sided_p": 0.06946948377747825
+    },
+    {
+      "model": "full",
+      "full_shots": 10000,
+      "full_failures": 228,
+      "stim_shots": 1000000,
+      "stim_failures": 24690,
+      "full_ler": 0.0228,
+      "stim_ler": 0.02469,
+      "delta": -0.0018899999999999993,
+      "delta_ci95_low": -0.004654461732896608,
+      "delta_ci95_high": 0.0012386059956199036,
+      "rate_ratio": 0.9234507897934386,
+      "nominal_fisher_two_sided_p": 0.24336984565866218
+    }
+  ],
+  "nominal_existing_vs_additional_fisher_p": 0.09645292631924982,
+  "timing": {
+    "full_additional_hours": 2.860205028641668,
+    "full_total_hours_including_history": 3.655094848931391,
+    "stim_sampling_and_decoding_seconds": 0.4321772500043153,
+    "stim_compile_seconds": 0.0044258350008021
+  },
+  "interpretation": "No statistically resolved full-vs-Pauli difference at nominal 95% confidence; equivalence is not established. Initial apparent increase did not persist.",
+  "limitations": [
+    "Z memory only",
+    "distance 3 and 3 rounds only",
+    "single calibrated condition",
+    "same Pauli-derived MWPM decoder",
+    "memoryless reduced spin channel",
+    "exploratory extension chosen after inspecting previous data; nominal inference",
+    "combined and additional estimates are not independent"
+  ]
+}

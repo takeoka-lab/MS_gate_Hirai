@@ -1,0 +1,4 @@
+condition,full_variance,pauli_variance,full_fraction_of_difference_variance
+nominal_rectangular,4.379319e-06,4.2170690311000006e-08,0.9904623343568094
+calibrated_rectangular,2.228016e-06,2.4080403900000003e-08,0.9893075607872294
+calibrated_hughes,1.1172309999999999e-06,1.2224785116e-08,0.989176393377148

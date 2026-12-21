@@ -1,0 +1,69 @@
+{
+  "infidelity": {
+    "source": "figures/infidelity_all_nominal.pdf",
+    "crop_box": null,
+    "path": "/Users/hirainoa/Desktop/量子/project/Moon_shot__高橋PJ/MS_gate_Hirai/.codex-build/results_summary_20261202/pdf_images/infidelity.png",
+    "width": 512.39952,
+    "height": 353.99952
+  },
+  "chi_real": {
+    "source": "results/calibration_channel_comparison/post_gate_noise_chi_after_nbar_4p0.pdf",
+    "crop_box": [
+      0,
+      0,
+      365,
+      315
+    ],
+    "path": "/Users/hirainoa/Desktop/量子/project/Moon_shot__高橋PJ/MS_gate_Hirai/.codex-build/results_summary_20261202/pdf_images/chi_real.png",
+    "width": 365.0,
+    "height": 315.0
+  },
+  "generator": {
+    "source": "figures/nominal_generator_vs_nbar.pdf",
+    "crop_box": [
+      0,
+      0,
+      395.75952,
+      235
+    ],
+    "path": "/Users/hirainoa/Desktop/量子/project/Moon_shot__高橋PJ/MS_gate_Hirai/.codex-build/results_summary_20261202/pdf_images/generator.png",
+    "width": 395.75952,
+    "height": 235.0
+  },
+  "drive_rect": {
+    "source": "figures/bowers_hughes_waveforms_n4.pdf",
+    "crop_box": [
+      0,
+      0,
+      336,
+      414
+    ],
+    "path": "/Users/hirainoa/Desktop/量子/project/Moon_shot__高橋PJ/MS_gate_Hirai/.codex-build/results_summary_20261202/pdf_images/drive_rect.png",
+    "width": 336.0,
+    "height": 414.0
+  },
+  "drive_hughes": {
+    "source": "figures/bowers_hughes_waveforms_n4.pdf",
+    "crop_box": [
+      634,
+      0,
+      936,
+      414
+    ],
+    "path": "/Users/hirainoa/Desktop/量子/project/Moon_shot__高橋PJ/MS_gate_Hirai/.codex-build/results_summary_20261202/pdf_images/drive_hughes.png",
+    "width": 302.0,
+    "height": 414.0
+  },
+  "pulse_infidelity": {
+    "source": "figures/pulse_shaping_residual_errors_100us.pdf",
+    "crop_box": [
+      0,
+      222,
+      519.054233,
+      411.617565
+    ],
+    "path": "/Users/hirainoa/Desktop/量子/project/Moon_shot__高橋PJ/MS_gate_Hirai/.codex-build/results_summary_20261202/pdf_images/pulse_infidelity.png",
+    "width": 519.054233,
+    "height": 189.617565
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": "full_0010",
+  "stream": "full_extension",
+  "stage": "extension",
+  "basis": "z",
+  "model": "full",
+  "backend": "Aer statevector",
+  "batch": 10,
+  "seed": 3097974466,
+  "shots": 64,
+  "failures": 1,
+  "sampling_s": 83.03788683300002,
+  "postprocess_s": 0.0007448750000094151,
+  "compile_s": 0.0,
+  "completed_at": "2026-12-17T19:16:22.092278+09:00"
+}

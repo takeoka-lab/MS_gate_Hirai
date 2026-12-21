@@ -1,0 +1,12 @@
+{
+  "condition": "calibrated_hughes",
+  "passed": true,
+  "ideal_shots": 16,
+  "warmup_shots": 2,
+  "ideal_check_s": 2.6081471249999595,
+  "warmup_s": 2.5413373750052415,
+  "seeds": {
+    "ideal_check": 1232148551,
+    "warmup": 340262196
+  }
+}
